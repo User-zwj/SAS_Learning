@@ -1,0 +1,50 @@
+                                                   Data Set arttours
+
+  Obs       City  Nights  LandCost  NumberOfEvents   EventDescription  TourGuide  BackUpGuide
+    1  Rome            3       750               7  4 M, 3 G           D'Amico    Torres
+    2  Paris           8      1680               6  5 M, 1 other       Lucas      Lucas
+    3  London          6      1230               5  3 M, 2 G           Wilson     Lucas
+    4  New York        6         .               8  5 M, 1 G, 2 other  Lucas      D'Amico
+    5  Madrid          3       370               5  3 M, 2 other       Torres     D'Amico
+    6  Amsterdam       4       580               6  3 M, 3 G                      Vandever
+
+                                                    Tour Information
+
+  Obs       City  Nights  LandCost  NumberOfEvents  TourGuide        Calendar
+    1  Rome            3       780               7  D'Amico    Check schedule
+    2  Paris           8      1680               6  Torres
+    3  London          6      1230               5  Wilson
+    4  New York        6         .               8  Lucas      Check schedule
+    5  Madrid          3       370               5  Torres     Check schedule
+    6  Amsterdam       4       580               6             Check schedule
+
+                                                      Tour Prices
+
+  Obs       City  LandCost   Price
+    1  Rome            750  Midum
+    2  Paris          1680  High
+    3  London         1230  Midum
+    4  New York          .  Low
+    5  Madrid          370  Low
+    6  Amsterdam       580  Low
+
+                                                      Tour Guides
+
+  Obs       City  TourGuide
+    1  Rome       D'Amico
+    2  Paris      Lucas
+    3  London     Wilson
+    4  New York   Lucas
+    5  Madrid     Balarezo
+    6  Amsterdam
+
+                                                      Tour Events
+
+  Obs       City   EventDescription  OtherEvents
+    1  Rome       4 M, 3 G           No
+    2  Paris      5 M, 1 other       Yes
+    3  London     3 M, 2 G           No
+    4  New York   5 M, 1 G, 2 other  Yes
+    5  Madrid     3 M, 2 other       Yes
+    6  Amsterdam  3 M, 3 G           No
+

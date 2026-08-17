@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-17T16:25:00Z",
+  "_captured_run_id": "r_87fd59fd52484a52be98c1b45798a78d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: Wrote attractions (6 rows, 6 columns).",
+    "NOTE: Wrote updatedattractions (6 rows, 6 columns).",
+    "NOTE: Wrote changes (6 rows, 7 columns).",
+    "NOTE: PROC PRINT completed: 6 observations printed, 7 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

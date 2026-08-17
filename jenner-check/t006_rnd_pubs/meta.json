@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_rnd_pubs",
+  "source_file": "Book_Chp17.sas",
+  "source_blob_sha": "5cc6e3a1130782ce1f3af1199232eb81e28ac46f",
+  "source_commit": "fa40f31991fb751cb79646d2c597dbc38bcb1678",
+  "notes": "Two department staffing rosters (inline DATALINES, fully self-contained), sorted and interleaved by Project via a BY-group SET. Curly quotes in the original title strings were normalized to straight quotes; logic unchanged."
+}

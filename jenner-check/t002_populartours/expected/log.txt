@@ -1,0 +1,57 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA populartours
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote populartours (10 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=populartours
+
+NOTE: PROC PRINT completed: 10 observations printed, 5 variables
+NOTE: DATA newtour
+
+
+NOTE: Read 10 rows from populartours.
+NOTE: Wrote newtour (10 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=newtour
+
+NOTE: PROC PRINT completed: 10 observations printed, 7 variables
+NOTE: DATA moretour
+
+
+NOTE: Read 10 rows from populartours.
+NOTE: Wrote moretour (10 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=moretour
+
+NOTE: PROC PRINT completed: 10 observations printed, 7 variables
+NOTE: DATA toursunder2K
+
+
+NOTE: Read 10 rows from populartours.
+NOTE: Wrote toursunder2K (6 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=toursunder2K
+
+NOTE: PROC PRINT completed: 6 observations printed, 6 variables
+NOTE: DATA toursunder2K2
+
+
+NOTE: Read 10 rows from populartours.
+NOTE: Wrote toursunder2K2 (5 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=toursunder2K2
+
+NOTE: PROC PRINT completed: 5 observations printed, 6 variables

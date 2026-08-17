@@ -1,0 +1,95 @@
+                           Sales Department Employees                          1
+
+  Obs  EmployeeID                Name   HireDate  Salary  HomePhone
+    1  429685482   Martin, Virginia    09AUG1990   34800  493-0824
+    2  244967839   Singleton, MaryAnn  24APR1995   27900  929-2623
+    3  996740216   Leighton, Maurice   16DEC1993   32600  933-6908
+    4  675443925   Freuler, Carl       15FEB1998   29900  493-3993
+    5  845729308   Cage, Merce         19OCT1992   39800  286-0519
+
+                     Customer Support Department Employees                     1
+
+  Obs  EmployeeID            Name   HireDate  Salary  HomePhone
+    1  324987451   Sayre, Jay      15NOV1994   44800  933-2998
+    2  596771321   Tolson, Andrew  18MAR1998   41200  929-4800
+    3  477562122   Jensen, Helga   01FEB1991   47400  286-2816
+    4  894724859   Kulenic, Marie  24JUN1993   41400  493-1472
+    5  988427431   Zweerink, Anna  07JUL1995   43700  929-3885
+
+              Employees in Sales and Customer Support Departments              1
+
+  Obs  EmployeeID                Name   HireDate  Salary  HomePhone
+    1  429685482   Martin, Virginia    09AUG1990   34800  493-0824
+    2  244967839   Singleton, MaryAnn  24APR1995   27900  929-2623
+    3  996740216   Leighton, Maurice   16DEC1993   32600  933-6908
+    4  675443925   Freuler, Carl       15FEB1998   29900  493-3993
+    5  845729308   Cage, Merce         19OCT1992   39800  286-0519
+    6  324987451   Sayre, Jay          15NOV1994   44800  933-2998
+    7  596771321   Tolson, Andrew      18MAR1998   41200  929-4800
+    8  477562122   Jensen, Helga       01FEB1991   47400  286-2816
+    9  894724859   Kulenic, Marie      24JUN1993   41400  493-1472
+   10  988427431   Zweerink, Anna      07JUL1995   43700  929-3885
+
+                         Security Department Employees                         1
+
+  Obs  EmployeeID                Name  Gender   HireDate  Salary
+    1  744289612   Saparilas, Theresa  F       09MAY1998   33400
+    2  824904032   Brosnihan, Dylan    M       04JAN1992   38200
+    3  242779184   Chao, Daeyong       M       28SEP1995   37500
+    4  544382887   Slifkin, Leah       F       24JUL1994   45000
+    5  933476520   Perry, Marguerite   F       19APR1992   39900
+
+                     Employees in Sales, Customer Support,                     1
+                            and Security Departments
+
+  Obs  EmployeeID                Name   HireDate  Salary  HomePhone  Gender
+    1  429685482   Martin, Virginia    09AUG1990   34800  493-0824
+    2  244967839   Singleton, MaryAnn  24APR1995   27900  929-2623
+    3  996740216   Leighton, Maurice   16DEC1993   32600  933-6908
+    4  675443925   Freuler, Carl       15FEB1998   29900  493-3993
+    5  845729308   Cage, Merce         19OCT1992   39800  286-0519
+    6  324987451   Sayre, Jay          15NOV1994   44800  933-2998
+    7  596771321   Tolson, Andrew      18MAR1998   41200  929-4800
+    8  477562122   Jensen, Helga       01FEB1991   47400  286-2816
+    9  894724859   Kulenic, Marie      24JUN1993   41400  493-1472
+   10  988427431   Zweerink, Anna      07JUL1995   43700  929-3885
+   11  744289612   Saparilas, Theresa  09MAY1998   33400             F
+   12  824904032   Brosnihan, Dylan    04JAN1992   38200             M
+   13  242779184   Chao, Daeyong       28SEP1995   37500             M
+   14  544382887   Slifkin, Leah       24JUL1994   45000             F
+   15  933476520   Perry, Marguerite   19APR1992   39900             F
+
+
+              Employees in Sales and Customer Support Departments              2
+
+  Obs  EmployeeID                Name   HireDate  Salary  HomePhone
+    1  429685482   Martin, Virginia    09AUG1990   34800  493-0824
+    2  244967839   Singleton, MaryAnn  24APR1995   27900  929-2623
+    3  996740216   Leighton, Maurice   16DEC1993   32600  933-6908
+    4  675443925   Freuler, Carl       15FEB1998   29900  493-3993
+    5  845729308   Cage, Merce         19OCT1992   39800  286-0519
+    6  324987451   Sayre, Jay          15NOV1994   44800  933-2998
+    7  596771321   Tolson, Andrew      18MAR1998   41200  929-4800
+    8  477562122   Jensen, Helga       01FEB1991   47400  286-2816
+    9  894724859   Kulenic, Marie      24JUN1993   41400  493-1472
+   10  988427431   Zweerink, Anna      07JUL1995   43700  929-3885
+
+              Employees in the Sales and the Security Departments              2
+
+  Obs  EmployeeID                Name   HireDate  Salary  HomePhone
+    1  429685482   Martin, Virginia    09AUG1990   34800  493-0824
+    2  244967839   Singleton, MaryAnn  24APR1995   27900  929-2623
+    3  996740216   Leighton, Maurice   16DEC1993   32600  933-6908
+    4  675443925   Freuler, Carl       15FEB1998   29900  493-3993
+    5  845729308   Cage, Merce         19OCT1992   39800  286-0519
+    6  324987451   Sayre, Jay          15NOV1994   44800  933-2998
+    7  596771321   Tolson, Andrew      18MAR1998   41200  929-4800
+    8  477562122   Jensen, Helga       01FEB1991   47400  286-2816
+    9  894724859   Kulenic, Marie      24JUN1993   41400  493-1472
+   10  988427431   Zweerink, Anna      07JUL1995   43700  929-3885
+   11  744289612   Saparilas, Theresa  09MAY1998   33400
+   12  824904032   Brosnihan, Dylan    04JAN1992   38200
+   13  242779184   Chao, Daeyong       28SEP1995   37500
+   14  544382887   Slifkin, Leah       24JUL1994   45000
+   15  933476520   Perry, Marguerite   19APR1992   39900
+

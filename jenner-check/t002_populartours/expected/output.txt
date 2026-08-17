@@ -1,0 +1,61 @@
+                                                 Data Set populartours
+
+  Obs      Country  Nights  AirCost  LandCost    Vendor
+    1  Japan             8      982      1020  Express
+    2  Greece           12        .       748  Express
+    3  NewZealand       16     1368      1539  Southsea
+    4  Ireland           7      787       628  Express
+    5  Venezuela         9      426       505  Mundial
+    6  Italy             8      852       598  Express
+    7  Russia           14     1106      1024  A-B-C
+    8  Switzerland       9      816       834  Tour2000
+    9  Australia        12     1299      1169  Southsea
+   10  Brazil            8      682       610  Almeida
+
+                                                    Costs for Tours
+
+  Obs      Country  Nights  AirCost  LandCost  TotalCost  PeakAir      NightCost
+    1  Japan             8      982      1020       2002   1088.2          127.5
+    2  Greece           12        .       748          .        .  62.3333333333
+    3  NewZealand       16     1368      1539       2907   1512.8        96.1875
+    4  Ireland           7      787       628       1415    873.7  89.7142857143
+    5  Venezuela         9      426       505        931    476.6  56.1111111111
+    6  Italy             8      852       598       1450    945.2          74.75
+    7  Russia           14     1106      1024       2130   1224.6  73.1428571429
+    8  Switzerland       9      816       834       1650    905.6  92.6666666667
+    9  Australia        12     1299      1169       2468   1436.9  97.4166666667
+   10  Brazil            8      682       610       1292    758.2          76.25
+
+                                              Rounding and Summing Values
+
+  Obs      Country  AirCost  LandCost  RoundAir  TotalCostR  CostSum  RoundSum
+    1  Japan            982      1020      1000        2000     2002      2000
+    2  Greece             .       748         .           .      748       700
+    3  NewZealand      1368      1539      1350        2900     2907      2900
+    4  Ireland          787       628       800        1400     1415      1400
+    5  Venezuela        426       505       450         900      931       900
+    6  Italy            852       598       850        1500     1450      1500
+    7  Russia          1106      1024      1100        2100     2130      2100
+    8  Switzerland      816       834       800        1700     1650      1700
+    9  Australia       1299      1169      1300        2500     2468      2500
+   10  Brazil           682       610       700        1300     1292      1300
+
+                                                  Tours $2000 or less
+
+  Obs      Country  Nights  AirCost  LandCost  TotalCost    Vendor
+    1  Greece           12        .       748          .  Express
+    2  Ireland           7      787       628       1415  Express
+    3  Venezuela         9      426       505        931  Mundial
+    4  Italy             8      852       598       1450  Express
+    5  Switzerland       9      816       834       1650  Tour2000
+    6  Brazil            8      682       610       1292  Almeida
+
+                                                  Tours $2000 or less
+
+  Obs      Country  Nights  AirCost  LandCost  TotalCost    Vendor
+    1  Ireland           7      787       628       1415  Express
+    2  Venezuela         9      426       505        931  Mundial
+    3  Italy             8      852       598       1450  Express
+    4  Switzerland       9      816       834       1650  Tour2000
+    5  Brazil            8      682       610       1292  Almeida
+

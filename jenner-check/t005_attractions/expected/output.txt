@@ -1,0 +1,30 @@
+                                                  Data set attractions
+
+  Obs       City  Museums  Galleries  Other  TourGuide  YearsExperience
+    1  Rome             4          3      .  D'Amico                  2
+    2  Paris            5          .      1  Lucas                    5
+    3  London           3          2      .  Wilson                   3
+    4  New York         5          1      2  Lucas                    5
+    5  Madrid           .          .      5  Torres                   4
+    6  Amsterdam        3          3      .                           .
+
+                                              Updated Data set attractions
+
+  Obs       City  Museums  Galleries  Other  TourGuide  YearsExperience
+    1  Rome             4          3      .  D'Amico                  2
+    2  Paris            5          .      1  Lucas                    5
+    3  London           3          2      .  Wilson                   3
+    4  New York         5          1      2  Lucas                    5
+    5  Madrid           3          .      2  Torres                   4
+    6  Amsterdam        3          3      .  Vandever                 4
+
+                                                    Tour Attractions
+
+  Obs       City  Museums  Galleries  Other  TourGuide  YearsExperience  Count
+    1  Rome             4          3      0  D'Amico                  2      4
+    2  Paris            5          0      1  Lucas                    5      4
+    3  London           3          2      0  Wilson                   3      4
+    4  New York         5          1      2  Lucas                    5      4
+    5  Madrid           0          0      5  Torres                   4      4
+    6  Amsterdam        3          3      0                           .      4
+

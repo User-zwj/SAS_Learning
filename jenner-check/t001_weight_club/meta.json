@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_weight_club",
+  "source_file": "Book_Chp1.sas",
+  "source_blob_sha": "985276cce04602130225cd243cf9a1c50cd3cb0b",
+  "source_commit": "fa40f31991fb751cb79646d2c597dbc38bcb1678",
+  "notes": "Two DATA steps reading the same weight_club roster with column input then comma-delimited input, a PROC PRINT, and a PROC TABULATE mean summary by team. Fully self-contained (inline DATALINES), no data edits needed."
+}

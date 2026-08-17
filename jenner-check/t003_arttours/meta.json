@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_arttours",
+  "source_file": "Book_Chp9.sas",
+  "source_blob_sha": "15e5046e058c54ba1279a7ed018c099b52750ec3",
+  "source_commit": "fa40f31991fb751cb79646d2c597dbc38bcb1678",
+  "notes": "Column-INPUT read of the repo's own arttours rows, then a representative slice of the chapter's IF-THEN/ELSE conditional exercises: mutually exclusive price tiers, UPCASE comparison, and INDEX substring search. Data inlined as DATALINES since the shipped runner uploads script text only."
+}
