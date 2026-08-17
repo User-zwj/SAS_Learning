@@ -1,0 +1,77 @@
+NOTE: Option OBS changed to 100.
+NOTE: Option PAGESIZE changed to 60.
+NOTE: Option LINESIZE changed to 80.
+NOTE: DATA sales
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote sales (5 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=sales
+
+NOTE: PROC PRINT completed: 5 observations printed, 5 variables
+NOTE: DATA customer_support
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote customer_support (5 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=customer_support
+
+NOTE: PROC PRINT completed: 5 observations printed, 5 variables
+NOTE: DATA dept1_2
+
+
+NOTE: Read 5 rows from sales.
+NOTE: Read 5 rows from customer_support.
+NOTE: Wrote dept1_2 (10 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=dept1_2
+
+NOTE: PROC PRINT completed: 10 observations printed, 5 variables
+NOTE: DATA security
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote security (5 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=security
+
+NOTE: PROC PRINT completed: 5 observations printed, 5 variables
+NOTE: DATA dept1_3
+
+
+NOTE: Read 5 rows from sales.
+NOTE: Read 5 rows from customer_support.
+NOTE: Read 5 rows from security.
+NOTE: Wrote dept1_3 (15 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=dept1_3
+
+NOTE: PROC PRINT completed: 15 observations printed, 6 variables
+NOTE: PROC APPEND base=sales data=customer_support
+
+NOTE: Appended 5 rows.
+NOTE: PROC PRINT data=sales
+
+NOTE: PROC PRINT completed: 10 observations printed, 5 variables
+NOTE: PROC APPEND base=sales data=security
+
+WARNING: Variable Gender was not found on BASE= file. The variable will not be added to the BASE= file.
+NOTE: Appended 5 rows.
+NOTE: PROC PRINT data=sales
+
+NOTE: PROC PRINT completed: 15 observations printed, 5 variables

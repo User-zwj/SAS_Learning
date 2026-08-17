@@ -1,0 +1,65 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA tourrevenue
+
+NOTE: Processing inline DATALINES (13 lines)
+
+NOTE: Read 13 rows from DATALINES.
+NOTE: Wrote tourrevenue (13 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=tourrevenue
+
+NOTE: PROC PRINT completed: 13 observations printed, 4 variables
+NOTE: DATA total
+
+
+NOTE: Read 13 rows from tourrevenue.
+NOTE: Wrote total (13 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=total
+
+NOTE: PROC PRINT completed: 13 observations printed, 3 variables
+NOTE: PROC SORT data=tourrevenue
+
+NOTE: Read 13 rows from tourrevenue.
+NOTE: Wrote sorttour (13 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=sorttour
+
+NOTE: PROC PRINT completed: 13 observations printed, 4 variables
+NOTE: DATA totalby
+
+
+NOTE: Read 13 rows from sorttour.
+NOTE: Wrote totalby (13 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=totalby
+
+NOTE: PROC PRINT completed: 13 observations printed, 5 variables
+NOTE: DATA totalby2
+
+
+NOTE: Read 13 rows from sorttour.
+NOTE: Wrote totalby2 (3 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=totalby2
+
+NOTE: PROC PRINT completed: 3 observations printed, 3 variables
+NOTE: DATA mostrevenue
+
+
+NOTE: Read 13 rows from tourrevenue.
+NOTE: Wrote mostrevenue (13 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=mostrevenue
+
+NOTE: PROC PRINT completed: 13 observations printed, 5 variables

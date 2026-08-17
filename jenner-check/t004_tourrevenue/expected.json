@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-17T16:20:00Z",
+  "_captured_run_id": "r_ef85f357256a43be91ba5ad410b487d1",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: Wrote tourrevenue (13 rows, 4 columns).",
+    "NOTE: Wrote total (13 rows, 5 columns).",
+    "NOTE: Wrote totalby (13 rows, 5 columns).",
+    "NOTE: Wrote mostrevenue (13 rows, 6 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

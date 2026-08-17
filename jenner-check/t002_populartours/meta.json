@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_populartours",
+  "source_file": "Book_Chp7.sas",
+  "source_blob_sha": "8f5d27ed2e06fb142828a395b6e57df21939c62c",
+  "source_commit": "fa40f31991fb751cb79646d2c597dbc38bcb1678",
+  "notes": "Reads the repo's own populartours rows (previously via a hardcoded local INFILE path), computes TotalCost/PeakAir/NightCost, applies ROUND and SUM, and filters tours over $2000. Data inlined as DATALINES since the shipped runner uploads script text only, no data files."
+}

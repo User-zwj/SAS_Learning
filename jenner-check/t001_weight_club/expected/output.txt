@@ -1,0 +1,23 @@
+                                                    Health Club Data
+
+  Obs            Name  IdNumber    Team  StartWeight  EndWeight  Loss
+    1  David Shaw          1023  red             189        165    24
+    2  Amelia Serrano      1049  yellow          145        124    21
+    3  Alan Nance          1219  red             210        192    18
+    4  Ravi Sinha          1246  yellow          194        177    17
+    5  Ashley McKnigh      1078  red             127        118     9
+
+                                                    Health Club Data
+
+-------------------------------------------------
+|        |                 MEAN                 |
+|        |--------------------------------------|
+|        | StartWeight  |  EndWeight   |  Loss  |
+|--------+--------------+--------------+--------|
+|Team    |              |              |        |
+|--------|              |              |        |
+|red     | 175.333333333| 158.333333333|      17|
+|--------+--------------+--------------+--------|
+|yellow  |         169.5|         150.5|      19|
+-------------------------------------------------
+

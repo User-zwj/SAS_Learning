@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_dept_concat",
+  "source_file": "Book_Chp16.sas",
+  "source_blob_sha": "7f6d47112d5b0baf3f0a64f1fd0ec52466a89438",
+  "source_commit": "fa40f31991fb751cb79646d2c597dbc38bcb1678",
+  "notes": "Three department rosters (inline DATALINES, fully self-contained), stacked with SET across matching and differing variable sets, then concatenated with PROC APPEND (including FORCE for a variable mismatch). exit_code is 1 because of the documented APPEND FORCE warning (Variable Gender was not found on BASE= file) -- expected, not a defect. Curly quotes in title strings normalized to straight quotes; logic unchanged."
+}

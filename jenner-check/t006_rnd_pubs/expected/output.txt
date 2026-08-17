@@ -1,0 +1,53 @@
+                                       Research and Development Project Staffing
+
+  Obs  Department    Manager  Project  StaffCount
+    1  Designing   Daugherty  MP971            10
+    2  Coding      Newton     MP971             8
+    3  Testing     Miller     MP971             7
+    4  Designing   Ramirez    SL827             8
+    5  Coding      Cho        SL827            10
+    6  Testing     Baker      SL827             7
+    7  Designing   Hascal     WP057            11
+    8  Coding      Constant   WP057            13
+    9  Testing     Slivko     WP057            10
+
+                                             Publications Project Staffing
+
+  Obs  Department     Manager  Project  StaffCount
+    1  Editing     Franscombe  MP971             4
+    2  Writing     Morard      MP971             6
+    3  Production  Posey       MP971             4
+    4  Writing     Deakins     SL827             7
+    5  Production  King        SL827             5
+    6  Graphics    Lassiter    SL827             3
+    7  Editing     Miedema     SL827             5
+    8  Writing     Cook        WP057             5
+    9  Editing     Henry       WP057             3
+   10  Production  Krysonski   WP057             3
+   11  Graphics    Spackle     WP057             2
+
+                                   Project Participation by Research and Development
+                                              and Publications Departments
+
+  Obs  Department     Manager  Project  StaffCount
+    1  Designing   Daugherty   MP971            10
+    2  Editing     Franscombe  MP971             4
+    3  Coding      Newton      MP971             8
+    4  Writing     Morard      MP971             6
+    5  Testing     Miller      MP971             7
+    6  Production  Posey       MP971             4
+    7  Designing   Ramirez     SL827             8
+    8  Writing     Deakins     SL827             7
+    9  Coding      Cho         SL827            10
+   10  Production  King        SL827             5
+   11  Testing     Baker       SL827             7
+   12  Graphics    Lassiter    SL827             3
+   13  Editing     Miedema     SL827             5
+   14  Designing   Hascal      WP057            11
+   15  Writing     Cook        WP057             5
+   16  Coding      Constant    WP057            13
+   17  Editing     Henry       WP057             3
+   18  Testing     Slivko      WP057            10
+   19  Production  Krysonski   WP057             3
+   20  Graphics    Spackle     WP057             2
+

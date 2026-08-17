@@ -1,0 +1,92 @@
+                                                  Data Set tourrevenue
+
+  Obs      Country  LandCost    Vendor  NumberOfBookings
+    1  France            575  Express                 10
+    2  Spain             510  World                   12
+    3  Brazil            540  World                    6
+    4  India             489  Express                  .
+    5  Japan             720  Express                 10
+    6  Greece            698  Express                 20
+    7  New Zealand      1489  Southsea                 6
+    8  Venezuela         425  World                    8
+    9  Italy             468  Express                  9
+   10  USSR              924  World                    6
+   11  Switzerland       734  World                   20
+   12  Australia        1079  Southsea                10
+   13  Ireland           558  Express                  9
+
+                                                   Total Tours Booked
+
+  Obs      Country  NumberOfBookings  TotalBookings
+    1  France                     10             10
+    2  Spain                      12             22
+    3  Brazil                      6             28
+    4  India                       .             28
+    5  Japan                      10             38
+    6  Greece                     20             58
+    7  New Zealand                 6             64
+    8  Venezuela                   8             72
+    9  Italy                       9             81
+   10  USSR                        6             87
+   11  Switzerland                20            107
+   12  Australia                  10            117
+   13  Ireland                     9            126
+
+                                                   Sorted Tourrevenue
+
+  Obs      Country  LandCost    Vendor  NumberOfBookings
+    1  France            575  Express                 10
+    2  India             489  Express                  .
+    3  Japan             720  Express                 10
+    4  Greece            698  Express                 20
+    5  Italy             468  Express                  9
+    6  Ireland           558  Express                  9
+    7  New Zealand      1489  Southsea                 6
+    8  Australia        1079  Southsea                10
+    9  Spain             510  World                   12
+   10  Brazil            540  World                    6
+   11  Venezuela         425  World                    8
+   12  USSR              924  World                    6
+   13  Switzerland       734  World                   20
+
+                                             Summary of Bookings by Vendor
+
+  Obs  VendorBookings      Country  LandCost    Vendor  NumberOfBookings
+    1              10  France            575  Express                 10
+    2              10  India             489  Express                  .
+    3              20  Japan             720  Express                 10
+    4              40  Greece            698  Express                 20
+    5              49  Italy             468  Express                  9
+    6              58  Ireland           558  Express                  9
+    7               6  New Zealand      1489  Southsea                 6
+    8              16  Australia        1079  Southsea                10
+    9              12  Spain             510  World                   12
+   10              18  Brazil            540  World                    6
+   11              26  Venezuela         425  World                    8
+   12              32  USSR              924  World                    6
+   13              52  Switzerland       734  World                   20
+
+                                                Total Bookings by Vendor
+
+  Obs  VendorBookings    Vendor  NumberOfBookings
+    1              58  Express                  9
+    2              16  Southsea                10
+    3              52  World                   20
+
+                                                      Tour Revenue
+
+  Obs      Country  LandCost  NumberOfBookings  Revenue  HoldRevenue
+    1  France            575                10     5750         5750
+    2  Spain             510                12     6120         6120
+    3  Brazil            540                 6     3240         6120
+    4  India             489                 .        .         6120
+    5  Japan             720                10     7200         7200
+    6  Greece            698                20    13960        13960
+    7  New Zealand      1489                 6     8934        13960
+    8  Venezuela         425                 8     3400        13960
+    9  Italy             468                 9     4212        13960
+   10  USSR              924                 6     5544        13960
+   11  Switzerland       734                20    14680        14680
+   12  Australia        1079                10    10790        14680
+   13  Ireland           558                 9     5022        14680
+

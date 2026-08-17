@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_attractions",
+  "source_file": "Book_Chp13.sas",
+  "source_blob_sha": "7c952c2c90377868f209b1dcb2213b90276f317e",
+  "source_commit": "fa40f31991fb751cb79646d2c597dbc38bcb1678",
+  "notes": "Column-INPUT read of the repo's own attractions rows, an IF-THEN attribute-patching step, and an ARRAY + DO-loop pass that zeroes missing counts across three variables per row. Data inlined as DATALINES since the shipped runner uploads script text only."
+}

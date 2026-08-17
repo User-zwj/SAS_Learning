@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_tourrevenue",
+  "source_file": "Book_Chp12.sas",
+  "source_blob_sha": "44f40f8d55f9c6e7432049ab8d4383c9dc4f6658",
+  "source_commit": "fa40f31991fb751cb79646d2c597dbc38bcb1678",
+  "notes": "Column-INPUT read of the repo's own tourrevenue rows, a running-total DATA step, PROC SORT + BY-group FIRST./LAST. bookings summary, and a RETAIN-based max-revenue tracker. Data inlined as DATALINES since the shipped runner uploads script text only."
+}
